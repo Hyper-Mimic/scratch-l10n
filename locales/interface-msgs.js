@@ -24090,7 +24090,7 @@ export default {
     "gui.customProcedures.numberTextType": "数字或文本",
     "gui.customProcedures.addAnInputBoolean": "添加输入项",
     "gui.customProcedures.booleanType": "布尔值",
-    "gui.customProcedures.addALabel": "添加文本标签：",
+    "gui.customProcedures.addALabel": "添加文本标签",
     "gui.customProcedures.runWithoutScreenRefresh": "运行时不刷新屏幕",
     "gui.customProcedures.cancel": "取消",
     "gui.customProcedures.ok": "完成",
