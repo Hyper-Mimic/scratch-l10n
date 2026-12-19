@@ -24247,7 +24247,7 @@ export default {
     "gui.alerts.createsuccess": "作品已创建。",
     "gui.alerts.createcopysuccess": "作品已保存为副本。",
     "gui.alerts.createremixsuccess": "改编作品已保存。",
-    "gui.alerts.creating": "正在创建...",
+    "gui.alerts.creating": "正在创建……",
     "gui.alerts.creatingCopy": "正在复制作品……",
     "gui.alerts.creatingRemix": "正在改编作品……",
     "gui.alerts.creatingError": "无法创建作品。 请再试一次！",
